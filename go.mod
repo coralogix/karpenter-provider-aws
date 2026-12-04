@@ -165,4 +165,4 @@ require (
 	sigs.k8s.io/structured-merge-diff/v6 v6.4.2 // indirect
 )
 
-replace sigs.k8s.io/karpenter => github.com/coralogix/karpenter v1.15.1-cx3
+replace sigs.k8s.io/karpenter => github.com/coralogix/karpenter v1.15.1-cx4
